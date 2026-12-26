@@ -1,0 +1,108 @@
+gitUsername = 'wizrdry@Bruce-K2'
+
+print(gitUsername)
+
+
+email = 'wizrdry@proton.me'    
+print(f'Email: {email}')
+
+at_position = email.find('@')
+print(f'Position of @: {at_position}')
+
+username = email[:at_position]
+print(f'Username: {username}')
+
+has_at = '@' in email               #DOES IT HAVE?
+print(f'Has @ symbol: {has_at}')
+has_com = '.com' in email
+print(f'Has .com: {has_com}')
+
+
+messy_name = '  bRuCe kIMoLa  '
+print(f"Original name: '{messy_name}'")
+
+clean_name = messy_name.strip().title()     #STRIP- REMOVES WHITESPACES, & TITLE -CAPITAL FIRST LETTER OF EACH WORD
+print(f"Cleaned name: '{clean_name}'")
+
+messy_email = '  leHUhaHYA@gmaIl.com  '
+clean_email = messy_email.strip().lower()  #lowercase everything
+print(f"Original email: '{messy_email}'")
+print(f"Cleaned email: '{clean_email}'")
+
+name_badge = clean_name.upper()    #UPPERCASE EVERYTHING
+print(f'Name badge: {name_badge}')
+
+job_title = 'sOFTWARE ENGINEER/qUaNt FiNaNCE' 
+clean_title = job_title.capitalize()  #Capitalize first letter
+print(f'Job title: {clean_title}')
+
+
+at_pos = clean_email.find('@')  #find character index
+email_user = clean_email[:at_pos]  #slicing usinf find co-ordinates
+print(f'Email: {clean_email}')
+print(f'Username: {email_user}')
+
+
+display_name = email_user.replace('.', ' ').title() #replace characters/elements
+print(f'Display name: {display_name}')
+phone = '123-456-7890'
+phone_clean = phone.replace('-', '')            
+print(f'Phone with dashes: {phone}')
+print(f'Phone without dashes: {phone_clean}')
+
+
+full_address = '123 Main Street, Springfield, IL'  #SPLIT METHOD
+address_parts = full_address.split(', ')
+print(f'Address parts: {address_parts}')
+rejoined = ' | '.join(address_parts)              #JOIN METHOD
+print(f'Rejoined: {rejoined}')
+
+
+employee_code = 'EMP-2024-SD'                     #START WITH METHOD>
+starts_with_emp = employee_code.startswith('EMP')  
+ends_with_com = clean_email.endswith('.com')      #ENDS WITH METHOD
+print(f'Code: {employee_code}')
+print(f'Starts with EMP: {starts_with_emp}')
+print(f'Clean email: {clean_email}')
+print(f'Ends with .com: {ends_with_com}')
+
+
+badge_is_upper = name_badge.isupper()               #isUPPER
+print(f'Badge is uppercase: {badge_is_upper}')
+email_is_lower = clean_email.islower()             #islower
+print(f'Email is lowercase: {email_is_lower}')
+
+
+dot_count = clean_email.count('.')      #COUNT
+dash_count = employee_code.count('-')
+print(f"Dots in email: {dot_count}")
+print(f"Dashes in code: {dash_count}")
+
+
+#INTEGER & FLOAT OPS.
+
+
+myInt1 = 100
+myInt2 = 30
+
+floorDiv = myInt1 // myInt2
+print(f"Floor division: {floorDiv}")
+
+
+my_int_1 = 56
+my_int_2 = 12
+
+my_float_1 = 5.4
+my_float_2 = 12.0
+
+floor_div_ints = my_int_1 // my_int_2
+floor_div_floats = my_float_2 // my_float_1
+
+print('Integer Floor Division:', floor_div_ints) # Integer Floor Division: 4
+print('Float Floor Division:', floor_div_floats) # Float Floor Division: 2.0
+
+my_float_6 = 56.75
+my_int_6 = int(my_float_6)
+
+print(my_int_6)  
+print(type(my_int_6)) 
