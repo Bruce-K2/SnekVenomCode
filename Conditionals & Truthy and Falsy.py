@@ -126,15 +126,15 @@ else:
     print(f"An answer was given: {response}")
 
 
-print(f" A check whether there is a value is present using 'is':| {response is not None} ")
-print(f" A check whether there is a value is absent using 'isNot None':| {response is None} ")
+print(f" A check whether there is a value is present using 'isNotNone':| {response is not None} ")
+print(f" A check whether there is a value is absent using 'isNone':| {response is None} ")
 
 
 response1 = False
 print(response1 is True)
 print(response1 is False)
-print(response1 is not None) # 'is it not empty?' - basically the premise of this
-print(response1 is None) # 'is it tempty?' - basic premise
+print(response1 is not None) # 'is it not none?' - basically the premise of this
+print(response1 is None) # 'is it none?' - basic premise
 
 
 
